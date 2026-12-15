@@ -1,9 +1,10 @@
 # vaadin-flow-bugs
-A place to put code that demonstrates bugs in Vaadin Flow
+Reproducer for https://github.com/vaadin/flow/issues/28055
 
-Each bug is committed onto a different branch of this repository.
+Reproducer for this issue: https://github.com/vaadin/flow/issues/28055
 
-How to run this:
+How to run this and reproduce the bug (MacOS only):
 
-1. Run `mvn package jetty:run`
-1. Point browser at `http://localhost:8090/demo/` (note trailing slash)
+1. Verify Tomcat installed via homebrew as "tomcat"; if not edit `run.sh` and change `TOMCAT_NAME`
+1. Verify you are OK with the log file `${HOME}/vbug.log` being created
+1. Run the shell script `run.sh` and notice the error logged
