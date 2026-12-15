@@ -29,7 +29,7 @@
         <rpm.wardir>${rpm.webappdir}/${rpm.warname}</rpm.wardir>
 
         <!-- Dependency versions not inherited from parent -->
-        <vaadin.version>25.3.5</vaadin.version>
+        <vaadin.version>25.4.0</vaadin.version>
 
         <!-- We don't actually use Spring boot, this is only to eliminate warnings during compilation -->
         <spring-boot.version>4.1.2</spring-boot.version>
